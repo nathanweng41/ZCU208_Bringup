@@ -117,7 +117,6 @@ module rfdc_dac_align_sat_axis (
             wire signed [15:0] i_out;
             wire signed [15:0] q_out;
 
-
             assign i_in =
                 $signed(s_axis_tdata[lane*32 +: 16]);
 
